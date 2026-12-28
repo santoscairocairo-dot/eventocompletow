@@ -1,0 +1,11 @@
+name: EventoPlugin
+version: 1.0.0
+main: br.evento.Main
+api-version: '26.3'
+commands:
+  evento:
+    description: Minigames de evento
+    usage: /evento <entrar|sair|iniciar|parar|pos1|pos2|spawn|kit>
+permissions:
+  evento.admin:
+    default: op
